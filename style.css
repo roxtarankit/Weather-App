@@ -1,0 +1,74 @@
+/* Background */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1f3193, #a8e063);
+  font-family: "Segoe UI", sans-serif;
+  transition: background 0.5s ease;
+}
+
+/* Navbar */
+.glass-nav {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* Cards */
+.weather-card {
+  height: 100%;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 18px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.weather-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.18);
+}
+
+.weather-card.small {
+  font-size: 1.2rem;
+}
+
+/* Icons */
+.icon {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.icon.temp { color: #ff5722; }
+.icon.humidity { color: #2196f3; }
+.icon.wind { color: #4caf50; }
+
+/* Headings */
+.weather-card h1 {
+  font-size: 3rem;
+  margin: 10px 0;
+}
+
+.weather-card h5 {
+  font-weight: 600;
+}
+
+/* Background Themes */
+.hot {
+  background: linear-gradient(135deg, #ff512f, #f09819);
+}
+
+.cold {
+  background: linear-gradient(135deg, #2193b0, #6dd5ed);
+}
+
+.mild {
+  background: linear-gradient(135deg, #56ab2f, #a8e063);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .weather-card h1 {
+    font-size: 2.4rem;
+  }
+}
